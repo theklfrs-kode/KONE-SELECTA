@@ -1,0 +1,8 @@
+window.KONE_PROFILES=[
+{id:"direct",maxMiles:0.023,name:"THE DIRECT KONE",band:"DIRECT CONTACT",style:"hot",use:"REVELATION",desc:"Selected only when you are virtually on THE K-LINE itself.",reading:"Direct alignment. The KONE is no longer roadside furniture. It is an instrument."},
+{id:"inner",maxMiles:0.23,name:"THE INNER KONE",band:"INNER SIGNAL",style:"ritual",use:"CALIBRATION",desc:"Close enough for the line to interfere with ordinary cone behaviour.",reading:"The signal is strong. This KONE should be treated as a calibration object."},
+{id:"corridor",maxMiles:2.3,name:"THE SANCTIONED KONE",band:"2.3 MILE KORRIDOR",style:"gold",use:"FIELD WORK",desc:"The official KONE of the sacred 2.3 mile corridor.",reading:"You are within the sanctioned field. The KONE may now issue minor instructions."},
+{id:"edge",maxMiles:5,name:"THE EDGE KONE",band:"OUTER EDGE",style:"blue",use:"APPROACH",desc:"A transitional KONE for those approaching the corridor but not yet inside it.",reading:"You are near enough to feel the pull but not close enough to claim certainty."},
+{id:"hum",maxMiles:23,name:"THE HUM KONE",band:"OUTER HUM",style:"distant",use:"LISTENING",desc:"A KONE for distant resonance, lay-by intuition and motorway weather.",reading:"The line is distant but audible. Listen for the hum beneath ordinary traffic."},
+{id:"far",maxMiles:99999,name:"THE DISTANT KONE",band:"DISTANT STATIC",style:"ghost",use:"PILGRIMAGE",desc:"A ghost KONE for those far from the line but not beyond its mythology.",reading:"The KONE appears through static. The remedy is movement."}
+];
